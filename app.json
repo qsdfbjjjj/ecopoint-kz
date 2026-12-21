@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "EcoPoint KZ",
+    "slug": "ecopoint-kz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "kz.almau.ecopoint"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "kz.almau.ecopoint"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "EcoPoint KZ использует геолокацию, чтобы найти ближайший пункт приёма вторсырья."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "EcoPoint KZ использует камеру для фотоотчёта о сдаче вторсырья.",
+          "photosPermission": "EcoPoint KZ использует галерею для выбора фото фотоотчёта."
+        }
+      ]
+    ]
+  }
+}
