@@ -50,7 +50,7 @@ npm run typecheck       # проверка TypeScript
 
 ## Сборка APK
 
-**GitHub Actions (автоматически):** при каждом push в `main` workflow `.github/workflows/android-apk.yml` прогоняет TypeScript и Jest и собирает APK. Скачать: вкладка **Actions** → последний запуск → **Artifacts** → `EcoPoint-KZ-apk`.
+**GitHub Actions (автоматически):** при каждом push в `main` workflow `.github/workflows/android-apk.yml` прогоняет TypeScript и Jest и собирает APK. Готовый файл публикуется по постоянной ссылке: https://github.com/qsdfbjjjj/ecopoint-kz/releases/download/apk-latest/EcoPoint-KZ.apk
 
 **EAS Build:**
 
