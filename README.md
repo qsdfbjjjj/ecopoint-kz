@@ -37,20 +37,22 @@ npm test                # тесты Jest
 npm run typecheck       # проверка TypeScript
 ```
 
-## Настройка REST API (обязательно перед запуском)
+## REST API
 
-Тестовые данные (10 пунктов в Алматы, 8 акций) лежат в `db.json`. Названия пунктов, телефоны и акции — демонстрационные.
+Данные (10 пунктов приёма в Алматы, 8 эко-акций; названия демонстрационные) лежат в папке `api/` и отдаются по HTTPS:
 
-**Вариант А — My JSON Server (проще всего).** Загрузите проект в публичный GitHub-репозиторий (файл `db.json` в корне). В `src/services/config.ts` укажите:
-```ts
-export const API_BASE_URL = 'https://my-json-server.typicode.com/<ваш-логин>/<репозиторий>';
-```
+- `GET https://raw.githubusercontent.com/qsdfbjjjj/ecopoint-kz/main/api/points`
+- `GET https://raw.githubusercontent.com/qsdfbjjjj/ecopoint-kz/main/api/events`
 
-**Вариант Б — MockAPI.io.** Создайте проект, ресурсы `points` и `events`, вставьте в них массивы из `db.json`, укажите адрес вида `https://<id>.mockapi.io/api/v1`.
+Адрес задан в `src/services/config.ts`. Чтобы изменить данные, отредактируйте файлы в `api/` и сделайте push. Альтернатива — MockAPI.io (ресурсы `points` и `events`, данные из `db.json`).
 
 Проверка обработки ошибок на защите: включите авиарежим → «Потяните вниз» → появится сообщение об ошибке сети с кнопкой «Повторить».
 
-## Сборка APK через EAS
+## Сборка APK
+
+**GitHub Actions (автоматически):** при каждом push в `main` workflow `.github/workflows/android-apk.yml` прогоняет TypeScript и Jest и собирает APK. Скачать: вкладка **Actions** → последний запуск → **Artifacts** → `EcoPoint-KZ-apk`.
+
+**EAS Build:**
 
 ```bash
 npm install -g eas-cli

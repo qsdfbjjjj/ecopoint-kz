@@ -1,0 +1,156 @@
+[
+  {
+    "id": "1",
+    "name": "Эко-пункт «Бостандык»",
+    "city": "Алматы",
+    "address": "ул. Тимирязева, 42",
+    "latitude": 43.2265,
+    "longitude": 76.9126,
+    "wasteTypes": [
+      "plastic",
+      "paper",
+      "glass"
+    ],
+    "workingHours": "Пн–Сб 09:00–19:00",
+    "phone": "+7 700 000 00 01",
+    "rating": 4.7
+  },
+  {
+    "id": "2",
+    "name": "Эко-пункт «AlmaU Green»",
+    "city": "Алматы",
+    "address": "ул. Розыбакиева, 227",
+    "latitude": 43.238,
+    "longitude": 76.889,
+    "wasteTypes": [
+      "plastic",
+      "paper",
+      "batteries"
+    ],
+    "workingHours": "Пн–Пт 08:00–18:00",
+    "phone": "+7 700 000 00 02",
+    "rating": 4.9
+  },
+  {
+    "id": "3",
+    "name": "Приём стекла «Медеу»",
+    "city": "Алматы",
+    "address": "пр. Достык, 105",
+    "latitude": 43.235,
+    "longitude": 76.957,
+    "wasteTypes": [
+      "glass"
+    ],
+    "workingHours": "Ежедневно 10:00–20:00",
+    "phone": "+7 700 000 00 03",
+    "rating": 4.3
+  },
+  {
+    "id": "4",
+    "name": "Металлолом «Ауэзов»",
+    "city": "Алматы",
+    "address": "мкр. 6, 15",
+    "latitude": 43.229,
+    "longitude": 76.858,
+    "wasteTypes": [
+      "metal",
+      "batteries"
+    ],
+    "workingHours": "Пн–Сб 08:00–17:00",
+    "phone": "+7 700 000 00 04",
+    "rating": 4.1
+  },
+  {
+    "id": "5",
+    "name": "Эко-бокс «Есентай»",
+    "city": "Алматы",
+    "address": "пр. Аль-Фараби, 77",
+    "latitude": 43.218,
+    "longitude": 76.928,
+    "wasteTypes": [
+      "plastic",
+      "glass",
+      "paper",
+      "metal"
+    ],
+    "workingHours": "Ежедневно 10:00–22:00",
+    "phone": "+7 700 000 00 05",
+    "rating": 4.8
+  },
+  {
+    "id": "6",
+    "name": "Пункт «Турксиб»",
+    "city": "Алматы",
+    "address": "ул. Майлина, 12",
+    "latitude": 43.33,
+    "longitude": 76.96,
+    "wasteTypes": [
+      "paper",
+      "metal"
+    ],
+    "workingHours": "Пн–Пт 09:00–18:00",
+    "phone": "+7 700 000 00 06",
+    "rating": 3.9
+  },
+  {
+    "id": "7",
+    "name": "Батарейки-бокс «Алмалы»",
+    "city": "Алматы",
+    "address": "ул. Толе би, 60",
+    "latitude": 43.255,
+    "longitude": 76.93,
+    "wasteTypes": [
+      "batteries"
+    ],
+    "workingHours": "Ежедневно 09:00–21:00",
+    "phone": "+7 700 000 00 07",
+    "rating": 4.5
+  },
+  {
+    "id": "8",
+    "name": "Эко-пункт «Наурызбай»",
+    "city": "Алматы",
+    "address": "ул. Шаляпина, 120",
+    "latitude": 43.21,
+    "longitude": 76.83,
+    "wasteTypes": [
+      "plastic",
+      "paper",
+      "glass",
+      "metal"
+    ],
+    "workingHours": "Вт–Вс 10:00–18:00",
+    "phone": "+7 700 000 00 08",
+    "rating": 4.4
+  },
+  {
+    "id": "9",
+    "name": "Эко-пункт «Медеуский»",
+    "city": "Алматы",
+    "address": "ул. Кабанбай батыра, 30",
+    "latitude": 43.26,
+    "longitude": 76.955,
+    "wasteTypes": [
+      "plastic",
+      "metal"
+    ],
+    "workingHours": "Пн–Сб 09:00–18:00",
+    "phone": "+7 700 000 00 09",
+    "rating": 4.0
+  },
+  {
+    "id": "10",
+    "name": "Эко-пункт «Жетысу»",
+    "city": "Алматы",
+    "address": "ул. Северное кольцо, 5",
+    "latitude": 43.29,
+    "longitude": 76.91,
+    "wasteTypes": [
+      "glass",
+      "paper"
+    ],
+    "workingHours": "Пн–Пт 09:00–17:00",
+    "phone": "+7 700 000 00 10",
+    "rating": 3.8
+  }
+]
