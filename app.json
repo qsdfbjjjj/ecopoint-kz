@@ -37,6 +37,12 @@
           "photosPermission": "EcoPoint KZ использует галерею для выбора фото фотоотчёта."
         }
       ]
-    ]
+    ],
+    "owner": "beka007s-team",
+    "extra": {
+      "eas": {
+        "projectId": "6508438d-0ac1-49d2-90ae-5a84e379ec51"
+      }
+    }
   }
 }
